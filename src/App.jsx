@@ -24,8 +24,6 @@ function App() {
       <WeatherDisplay city="Jakarta" /> 
 
       <AudioPlayer src={LOFI_SRC} />
-
-      <h3 style={{ marginTop: '20px', color: '#fff' }}>Daily Activity</h3>
       
     </div>
   );
