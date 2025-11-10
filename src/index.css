@@ -1,0 +1,29 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, #root {
+  background-color: transparent !important;
+  color: #fff;
+  font-family: sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.widget-container {
+  background-color: rgba(40, 40, 40, 0.9);
+  padding: 15px 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.audio-controls {
+    background-color: #20b2aa;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
